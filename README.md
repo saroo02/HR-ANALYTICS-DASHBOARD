@@ -27,7 +27,3 @@ This project is an interactive HR Analytics Dashboard designed to analyze employ
 - Administration department shows significant attrition
 - Salary range impacts employee turnover trends
 - Job satisfaction varies across roles
-
-
-## Author
-Your Name
